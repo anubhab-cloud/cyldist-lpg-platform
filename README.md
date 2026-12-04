@@ -101,12 +101,7 @@ npm run migrate
 npm run seed
 ```
 
-This creates:
-- **Admin**: `admin@cylinderplatform.com` / `Admin@123456`
-- **Agent 1**: `rajesh.agent@cylinderplatform.com` / `Agent@123456`
-- **Agent 2**: `priya.agent@cylinderplatform.com` / `Agent@123456`
-- **Customer**: `amit@example.com` / `Customer@123`
-- **3 Warehouses** across Delhi NCR
+This creates sample admin, delivery-agent, customer, and warehouse records. The seed script may use development-only credentials; inspect `scripts/seed.js` and set unique passwords before running it anywhere shared or internet-accessible. Never reuse sample credentials in production.
 
 ### 5. Start the Server
 
